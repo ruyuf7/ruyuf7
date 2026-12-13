@@ -1,15 +1,15 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Ruyuf Almajnooni. Data Analyst, BI, Agentic AI. Data Science graduate passionate about turning data into decisions and building AI that solves real problems. Saudi Arabia, open to work."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark-v2.svg"><img src="assets/header-light-v2.svg" width="100%" alt="Ruyuf Almajnooni. Data Analyst, BI, Agentic AI. Data Science graduate passionate about turning data into decisions and building AI that solves real problems. Saudi Arabia, open to work."></picture>
 
 **Data Analysis & BI:** Power BI · DAX · SQL · Python · Excel · KPI reporting<br>
 **AI:** Machine Learning · Deep Learning · LLMs · RAG · Agentic AI
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/reyouf-almajnooni) · [ruyuf.fm@gmail.com](mailto:ruyuf.fm@gmail.com)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/me-dark.svg"><img src="assets/me-light.svg" width="100%" alt="At a glance: 9 months as a Data Analyst, 35,000+ survey responses analyzed, 5+ Power BI dashboards built, 354 hours of training. Timeline: B.Sc. Data Science Aug 2022 to Jun 2026, Data Analyst Co-op Mar to Aug 2025, Data Analyst Seasonal Apr to Jun 2026, Agentic AI Bootcamp Aug to Oct 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/me-dark-v2.svg"><img src="assets/me-light-v2.svg" width="100%" alt="At a glance: 9 months as a Data Analyst, 35,000+ survey responses analyzed, 5+ Power BI dashboards built, 354 hours of training. Timeline: B.Sc. Data Science Aug 2022 to Jun 2026, Data Analyst Co-op Mar to Aug 2025, Data Analyst Seasonal Apr to Jun 2026, Agentic AI Bootcamp Aug to Oct 2026."></picture>
 
 ### Experience
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img src="assets/experience-light.svg" width="100%" alt="Data Analyst (Seasonal), Apr 2026 to Jun 2026, and Data Analyst (Co-op), Mar 2025 to Aug 2025."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark-v2.svg"><img src="assets/experience-light-v2.svg" width="100%" alt="Data Analyst (Seasonal), Apr 2026 to Jun 2026, and Data Analyst (Co-op), Mar 2025 to Aug 2025."></picture>
 ### Projects
 
 | Project | My work |
