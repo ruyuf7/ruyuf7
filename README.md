@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ruyuf Almajnooni: Data Analyst, Business Intelligence, Agentic AI" />
+  <img src="assets/header.svg" width="100%" alt="Ruyuf Almajnooni: Data Analyst and Agentic AI Builder" />
 </p>
 
 <p align="center">
@@ -8,7 +8,9 @@
 
 ### What I do
 
-I turn raw data into dashboards people can act on, and I build agentic AI systems: multi-agent pipelines with RAG, tool use and testing. When outliers are present, I report the median next to the mean, so the numbers tell the true story.
+<p align="center">
+  <img src="assets/pillars.svg" width="100%" alt="Agentic AI: multi-agent systems with LangChain, hybrid RAG retrieval over ChromaDB, ReAct and knowledge agents, knowledge bases from raw documents, testing agent routing and logic. Data and BI: Power BI dashboards with DAX, data cleaning in Power Query and Pandas, SQL and Excel analysis, median next to mean when outliers exist, clear KPIs." />
+</p>
 
 Looking for **Data Analyst, BI Analyst and junior AI** roles in Saudi Arabia. Available now.
 
@@ -25,7 +27,7 @@ Looking for **Data Analyst, BI Analyst and junior AI** roles in Saudi Arabia. Av
 ### Toolkit
 
 <p align="center">
-  <img src="assets/skills.svg" width="100%" alt="BI and analysis: Power BI, DAX, Power Query, Excel, Tableau, SQL. Programming: Python, Pandas, NumPy. Agentic AI: multi-agent systems, LLMs, RAG, LangChain, ChromaDB." />
+  <img src="assets/skills.svg" width="100%" alt="Agentic AI: multi-agent systems, LLMs, RAG, hybrid retrieval, ReAct, LangChain, ChromaDB. BI and analysis: Power BI, DAX, Power Query, Excel, Tableau, SQL. Programming: Python, Pandas, NumPy." />
 </p>
 
 ### Journey
