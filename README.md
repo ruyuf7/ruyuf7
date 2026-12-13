@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Ruyuf Almajnooni. Data Analyst, BI, Agentic AI. Data Science graduate, Saudi Arabia, open to work."></picture>
 
-**Data Science graduate passionate about turning data into decisions and building AI that solves real problems.**
+### Data Science graduate passionate about turning data into decisions and building AI that solves real problems.
 
 **Data Analysis & BI:** Power BI · DAX · SQL · Python · Excel · KPI reporting<br>
 **AI:** Machine Learning · Deep Learning · LLMs · RAG · Agentic AI
