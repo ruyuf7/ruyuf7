@@ -1,49 +1,37 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ruyuf Almajnooni: Data Analyst and Agentic AI Builder" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Ruyuf Almajnooni. Data Analyst, BI, Agentic AI. Data Science graduate, Saudi Arabia, open to work."></picture>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ruyuf7&label=profile%20views&color=26876A&style=flat-square" alt="Profile views" />
-</p>
+I turn complex data into clear KPIs and Power BI dashboards that teams act on, and I build agentic AI systems, including **Arabic-language** RAG assistants.
 
-### What I do
+**Featured:** [HelpDesk360 dashboard](https://github.com/ruyuf7/HelpDesk360-PowerBI-Dashboard) · **Contact:** [LinkedIn](https://www.linkedin.com/in/reyouf-almajnooni) · [ruyuf.fm@gmail.com](mailto:ruyuf.fm@gmail.com)
 
-<p align="center">
-  <img src="assets/pillars.svg" width="100%" alt="Agentic AI: multi-agent systems with LangChain, hybrid RAG retrieval over ChromaDB, ReAct and knowledge agents, knowledge bases from raw documents, testing agent routing and logic. Data and BI: Power BI dashboards with DAX, data cleaning in Power Query and Pandas, SQL and Excel analysis, median next to mean when outliers exist, clear KPIs." />
-</p>
 
-Looking for **Data Analyst, BI Analyst and junior AI** roles in Saudi Arabia. Available now.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/me-dark.svg"><img src="assets/me-light.svg" width="100%" alt="At a glance: 9 months as a Data Analyst, 35,000+ survey responses analyzed, 5+ Power BI dashboards built, 354 hours of training. Timeline: B.Sc. Data Science Aug 2022 to Jun 2026, Data Analyst Co-op Mar to Aug 2025, Data Analyst Seasonal Apr to Jun 2026, Agentic AI Bootcamp Aug to Oct 2026."></picture>
 
-### Featured work
+### Experience
 
-<p align="center">
-  <a href="https://github.com/ruyuf7/HelpDesk360-PowerBI-Dashboard"><img src="assets/card-helpdesk.svg" width="32%" alt="HelpDesk360: Power BI service desk dashboard" /></a>
-  <a href="https://github.com/MawadhAloufi2/Murshed-Smart-Assistant-System-for-Student-Guidance-Automtion"><img src="assets/card-murshid.svg" width="32%" alt="Murshid: Arabic multi-agent academic advising system (team project)" /></a>
-  <a href="https://github.com/ruyuf7/C-Sync"><img src="assets/card-csync.svg" width="32%" alt="C-Sync: six-agent course update system (team project)" /></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img src="assets/experience-light.svg" width="100%" alt="Data Analyst (Seasonal), Apr 2026 to Jun 2026, and Data Analyst (Co-op), Mar 2025 to Aug 2025."></picture>
+### Projects
 
-<sub>Murshid and C-Sync are team projects; the cards list my part only. Team results: Murshid 96.43% intent-routing accuracy and 100% on study-plan logic tests; C-Sync turned 74 signals into 57 trends and 29 recommendations in a four-week run.</sub>
+| Project | My work |
+| --- | --- |
+| [**HelpDesk360**](https://github.com/ruyuf7/HelpDesk360-PowerBI-Dashboard)<br><sub>Power BI · DAX</sub> | Service desk dashboard over 66,691 tickets. DAX measures for volume and both mean and median resolution time: the median (35 days) shows the typical ticket, while outliers push the mean to 770 days |
+| [**Murshid**](https://github.com/MawadhAloufi2/Murshed-Smart-Assistant-System-for-Student-Guidance-Automtion)<br><sub>Graduation project · team</sub> | Arabic multi-agent academic advisor (RAG, ReAct, Chroma, Firebase). **My part:** extracted, validated and structured the 376-document knowledge base, built the data publishing pipeline and knowledge agent, and tested the system. **Team result:** 96.43% intent-routing accuracy, 100% on study-plan logic tests |
+| [**C-Sync**](https://github.com/ruyuf7/C-Sync)<br><sub>Agentic AI capstone · team</sub> | Six-agent system that recommends instructor-approved course updates. **My part:** data ingestion, hybrid RAG curriculum retrieval (ChromaDB, LangChain) and the curriculum agent. **Team result:** 74 signals → 57 trends → 29 recommendations in a four-week run |
 
-### Toolkit
+### Skills
 
-<p align="center">
-  <img src="assets/skills.svg" width="100%" alt="Agentic AI: multi-agent systems, LLMs, RAG, hybrid retrieval, ReAct, LangChain, ChromaDB. BI and analysis: Power BI, DAX, Power Query, Excel, Tableau, SQL. Programming: Python, Pandas, NumPy." />
-</p>
+| Area | Tools |
+| --- | --- |
+| Data Analysis & BI | Power BI, DAX, Power Query, Excel, SQL, Tableau, PowerPoint · KPI reporting, dashboards, data cleaning, data quality review, report automation, statistical analysis, survey design |
+| Programming & Big Data | Python, PySpark, Spark, Hadoop (HDFS) |
+| AI & Machine Learning | Machine learning, deep learning, NLP, LLMs, RAG, agentic AI |
+| Soft skills | Executive report writing, Agile project management, cross-functional collaboration, analytical problem solving, data-driven decision making |
 
-### Journey
+### Education & Training
 
-<p align="center">
-  <img src="assets/timeline.svg" width="100%" alt="Data Analyst (Seasonal), Ekram Al-Daif, Apr–Jun 2026. B.Sc. Data Science, Umm Al-Qura University, 2026. Agentic AI Engineering Program, SDA × WeCloudData. Data Analyst (Co-op), Moasherat for Business Consulting, Mar–Aug 2025." />
-</p>
+- **B.Sc. in Data Science**, Umm Al-Qura University · Aug 2022 – Jun 2026 · Excellent with Second Honors
+- **Agentic AI Bootcamp** (280 h), Saudi Digital Academy & WeCloudData · Aug – Oct 2026
+- **Data Analyst in Power BI** (50 h), DataCamp · Jun 2026
+- **Python for Data Science, AI & Development** (24 h), IBM · Jun 2025
 
-### Let's talk
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/reyouf-almajnooni"><img src="assets/btn-linkedin.svg" width="260" alt="LinkedIn: reyouf-almajnooni" /></a>
-  &nbsp;
-  <a href="mailto:ruyuf.fm@gmail.com"><img src="assets/btn-email.svg" width="260" alt="Email: ruyuf.fm@gmail.com" /></a>
-</p>
-
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="" />
-</p>
+<sub>Languages: Arabic, English</sub>
