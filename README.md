@@ -1,9 +1,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Ruyuf Almajnooni. Data Analyst, BI, Agentic AI. Data Science graduate, Saudi Arabia, open to work."></picture>
 
-I turn complex data into clear KPIs and Power BI dashboards that teams act on, and I build agentic AI systems, including **Arabic-language** RAG assistants.
+**Data Science graduate passionate about turning data into decisions and building AI that solves real problems.**
 
-**Featured:** [HelpDesk360 dashboard](https://github.com/ruyuf7/HelpDesk360-PowerBI-Dashboard) · **Contact:** [LinkedIn](https://www.linkedin.com/in/reyouf-almajnooni) · [ruyuf.fm@gmail.com](mailto:ruyuf.fm@gmail.com)
+**Data Analysis & BI:** Power BI · DAX · SQL · Python · Excel · KPI reporting<br>
+**AI:** Machine Learning · Deep Learning · LLMs · RAG · Agentic AI
 
+**Contact:** [LinkedIn](https://www.linkedin.com/in/reyouf-almajnooni) · [ruyuf.fm@gmail.com](mailto:ruyuf.fm@gmail.com)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/me-dark.svg"><img src="assets/me-light.svg" width="100%" alt="At a glance: 9 months as a Data Analyst, 35,000+ survey responses analyzed, 5+ Power BI dashboards built, 354 hours of training. Timeline: B.Sc. Data Science Aug 2022 to Jun 2026, Data Analyst Co-op Mar to Aug 2025, Data Analyst Seasonal Apr to Jun 2026, Agentic AI Bootcamp Aug to Oct 2026."></picture>
 
