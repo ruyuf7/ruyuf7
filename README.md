@@ -15,6 +15,7 @@
 | Project | My work |
 | --- | --- |
 | [**HelpDesk360**](https://github.com/ruyuf7/HelpDesk360-PowerBI-Dashboard)<br><sub>Power BI · DAX</sub> | Service desk dashboard over 66,691 tickets. DAX measures for volume and both mean and median resolution time: the median (35 days) shows the typical ticket, while outliers push the mean to 770 days |
+| [**Saudi Development Projects**](https://github.com/ruyuf7/saudi-projects-tableau-dashboard)<br><sub>Tableau · Python</sub> | Audited and cleaned 2,182 rows into 1,530 unique projects (one project was repeated once per sector) and mapped 26 region names to the 13 administrative regions. Interactive dashboard with a map, filters and the at-risk share by region |
 | [**Murshid**](https://github.com/MawadhAloufi2/Murshed-Smart-Assistant-System-for-Student-Guidance-Automtion)<br><sub>Graduation project · team</sub> | Arabic multi-agent academic advisor (RAG, ReAct, Chroma, Firebase). **My part:** extracted, validated and structured the 376-document knowledge base, built the data publishing pipeline and knowledge agent, and tested the system. **Team result:** 96.43% intent-routing accuracy, 100% on study-plan logic tests |
 | [**C-Sync**](https://github.com/ruyuf7/C-Sync)<br><sub>Agentic AI capstone · team</sub> | Six-agent system that recommends instructor-approved course updates. **My part:** data ingestion, hybrid RAG curriculum retrieval (ChromaDB, LangChain) and the curriculum agent. **Team result:** 74 signals → 57 trends → 29 recommendations in a four-week run |
 
